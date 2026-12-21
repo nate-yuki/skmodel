@@ -1,0 +1,17 @@
+/grid7/seq
+/grid7/1
+/grid7/2
+/grid7/3
+/polus_cuda/serial
+/polus_cuda/omp
+/polus_cuda/mpi
+/polus_cuda/hybrid
+/polus_cuda/mpi_cuda
+*.o
+*.log
+*.err
+*.out
+*.zip
+*.tar.gz
+.vscode/
+.idea/
